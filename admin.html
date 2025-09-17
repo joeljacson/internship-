@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Admin Dashboard</h1>
+    </header>
+    <main>
+        <h2>Internships</h2>
+        <div id="internship-list"></div>
+
+        <h2>Add Internship</h2>
+        <form id="add-internship-form">
+            <input type="text" id="title" placeholder="Title" required>
+            <input type="text" id="description" placeholder="Description" required>
+            <input type="text" id="duration" placeholder="Duration" required>
+            <input type="number" id="seats" placeholder="Seats Available" required>
+            <button type="submit">Add Internship</button>
+        </form>
+
+        <h2>Registrations</h2>
+        <div id="registration-list"></div>
+    </main>
+    <script src="admin.js"></script>
+</body>
+</html>
